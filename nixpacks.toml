@@ -1,0 +1,11 @@
+# Railway / Nixpacks: build static site, serve production bundle (PORT from env)
+providers = ["node"]
+
+[phases.install]
+cmds = ["npm ci"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm run serve:prod"

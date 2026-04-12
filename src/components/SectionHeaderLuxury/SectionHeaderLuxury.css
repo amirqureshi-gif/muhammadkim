@@ -1,0 +1,121 @@
+.lux-section-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem 1.25rem 0.5rem;
+  position: relative;
+}
+
+.lux-section-header--compact {
+  margin-bottom: 2.5rem;
+  padding-top: 0.5rem;
+}
+
+/* Light-on-dark (e.g. Contact commitment band) */
+.lux-section-header--on-dark .lux-section-header__rule {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2) 25%,
+    rgba(201, 169, 98, 0.75) 50%,
+    rgba(255, 255, 255, 0.2) 75%,
+    transparent
+  );
+}
+
+.lux-section-header--on-dark .lux-section-header__diamond {
+  background: linear-gradient(135deg, #f0e6d2 0%, #c9a962 45%, #fff 100%);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.35);
+}
+
+.lux-section-header--on-dark .lux-section-header__eyebrow {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.lux-section-header--on-dark .lux-section-header__title {
+  color: #fff;
+  text-shadow: 0 2px 28px rgba(0, 0, 0, 0.25);
+}
+
+.lux-section-header--on-dark .lux-section-header__lede {
+  color: rgba(255, 255, 255, 0.92);
+  border-top-color: rgba(255, 255, 255, 0.22);
+}
+
+.lux-section-header--on-dark {
+  position: relative;
+  z-index: 1;
+}
+
+.lux-section-header__ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.lux-section-header__rule {
+  flex: 1;
+  max-width: 120px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(184, 161, 121, 0.35) 20%,
+    rgba(0, 87, 184, 0.45) 50%,
+    rgba(184, 161, 121, 0.35) 80%,
+    transparent
+  );
+}
+
+.lux-section-header__diamond {
+  width: 6px;
+  height: 6px;
+  background: linear-gradient(135deg, #c9a962 0%, #8b7355 50%, #0057b8 100%);
+  transform: rotate(45deg);
+  box-shadow: 0 0 12px rgba(201, 169, 98, 0.35);
+  flex-shrink: 0;
+}
+
+.lux-section-header__eyebrow {
+  font-family: 'Epilogue', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--lux-bronze, #7a6b52);
+  margin: 0 0 1.25rem;
+}
+
+.lux-section-header__title {
+  font-family: 'Epilogue', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.15rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: #121212;
+  margin: 0 0 1.75rem;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.06);
+}
+
+.lux-section-header--no-lede .lux-section-header__title {
+  margin-bottom: 0;
+}
+
+.lux-section-header__lede {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+  color: #4d4d4d;
+  margin: 0 auto;
+  max-width: 34em;
+  border-top: 1px solid rgba(0, 87, 184, 0.12);
+  padding-top: 1.75rem;
+}
