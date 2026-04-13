@@ -100,20 +100,11 @@
   flex-direction: row-reverse;
   align-items: center;
   gap: 10px;
-  padding: 14px 24px;
-  border-radius: 100px;
-  background: #fff;
-  color: #040401;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: none;
-  text-transform: lowercase;
-  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  /* Visual styling comes from global ui primitives (`ui-btn`). */
 }
 
 .hero-learn-more:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  /* Hover styling comes from global ui primitives (`ui-btn`). */
 }
 
 .hero-learn-more-icon {
@@ -138,14 +129,14 @@
   width: 100%;
   max-width: 1200px;
   background: #fff;
-  border-radius: 30px;
+  border-radius: var(--radius-2xl, 30px);
   padding: 25px 30px;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   gap: 24px 32px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-float, 0 20px 50px rgba(0, 0, 0, 0.12));
 }
 
 .rent-details-title-col {
@@ -163,7 +154,7 @@
   font-size: 21px;
   font-weight: 600;
   line-height: 1.2;
-  color: #0057b8;
+  color: var(--color-accent, #0057b8);
   margin: 0;
 }
 
@@ -196,21 +187,13 @@
 }
 
 .rent-details-item input {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 15px;
-  padding: 12px 14px;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
+  /* Visual styling comes from global ui primitives (`ui-input`). */
   width: 100%;
   box-sizing: border-box;
-  color: #040401;
-  background: #fff;
 }
 
 .rent-details-item input:focus {
-  outline: none;
-  border-color: #0057b8;
-  box-shadow: 0 0 0 2px rgba(0, 87, 184, 0.15);
+  /* Focus styling comes from global ui primitives (`ui-input`). */
 }
 
 .rent-details-item--submit {
@@ -220,21 +203,12 @@
 }
 
 .rent-search-btn {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  color: #fff;
-  background: #0057b8;
-  border: none;
-  border-radius: 50px;
-  padding: 12px 28px;
-  cursor: pointer;
+  /* Visual styling comes from global ui primitives (`ui-btn ui-btn--primary`). */
   white-space: nowrap;
-  transition: background 0.25s ease;
 }
 
 .rent-search-btn:hover {
-  background: #004494;
+  /* Hover styling comes from global ui primitives (`ui-btn`). */
 }
 
 @media (min-width: 900px) {

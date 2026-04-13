@@ -35,9 +35,9 @@ const Footer = () => {
               <input 
                 type="email" 
                 placeholder="Enter your email" 
-                className="newsletter-input"
+                className="newsletter-input ui-input"
               />
-              <button type="submit" className="newsletter-button">Subscribe</button>
+              <button type="submit" className="newsletter-button ui-btn ui-btn--gold">Subscribe</button>
             </form>
           </div>
         </div>

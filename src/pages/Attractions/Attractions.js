@@ -280,7 +280,7 @@ const Attractions = () => {
                 <div className="attraction-content">
                   <h3>{attraction.name}</h3>
                   <p className="attraction-preview">{attraction.description.substring(0, 100)}...</p>
-                  <button className="view-details-btn">View Details</button>
+                  <button className="view-details-btn ui-btn ui-btn--primary">View Details</button>
                 </div>
               </div>
             ))}
@@ -309,6 +309,7 @@ const Attractions = () => {
                     placeholder="Enter Full Name"
                     value={formData.fullName}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                   />
                 </div>
@@ -320,6 +321,7 @@ const Attractions = () => {
                     placeholder="Enter Your Email"
                     value={formData.email}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                   />
                 </div>
@@ -331,6 +333,7 @@ const Attractions = () => {
                     placeholder="Enter Phone Number"
                     value={formData.phone}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                   />
                 </div>
@@ -346,6 +349,7 @@ const Attractions = () => {
                     placeholder="Pickup Address"
                     value={formData.pickupAddress}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                   />
                 </div>
@@ -356,6 +360,7 @@ const Attractions = () => {
                     name="pickupDate"
                     value={formData.pickupDate}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                     min={new Date().toISOString().split('T')[0]}
                   />
@@ -368,6 +373,7 @@ const Attractions = () => {
                     placeholder="Drop Off Address"
                     value={formData.dropOffAddress}
                     onChange={handleChange}
+                    className="ui-input"
                     required
                   />
                 </div>
@@ -381,6 +387,7 @@ const Attractions = () => {
                     name="pickupTime"
                     value={formData.pickupTime}
                     onChange={handleChange}
+                    className="ui-select"
                     required
                   >
                     {timeSlots.map((time, index) => (
@@ -398,6 +405,7 @@ const Attractions = () => {
                     placeholder="Write Your Message"
                     value={formData.message}
                     onChange={handleChange}
+                    className="ui-textarea"
                   ></textarea>
                 </div>
               </div>
@@ -412,7 +420,7 @@ const Attractions = () => {
               )}
               <button
                 type="submit"
-                className="submit-booking-btn"
+                className="submit-booking-btn ui-btn ui-btn--primary"
                 disabled={formSubmitting}
               >
                 {formSubmitting ? 'Sending…' : 'Book Now'}

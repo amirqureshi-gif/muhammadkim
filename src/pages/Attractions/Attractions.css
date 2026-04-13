@@ -114,9 +114,9 @@
 
 .attraction-card {
   background: #fff;
-  border-radius: 16px;
+  border-radius: var(--radius-md, 16px);
   overflow: hidden;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-card, 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 18px 44px rgba(15, 17, 21, 0.06));
   transition: all 0.3s ease;
   cursor: pointer;
   display: flex;
@@ -125,7 +125,7 @@
 
 .attraction-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 12px 24px rgba(0, 87, 184, 0.2);
+  box-shadow: var(--shadow-float, 0 28px 56px rgba(15, 17, 21, 0.12));
 }
 
 .attraction-image-wrapper {
@@ -150,7 +150,7 @@
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: linear-gradient(135deg, #0057b8 0%, #003d82 100%);
+  background: linear-gradient(135deg, var(--lux-royal, #0057b8) 0%, var(--lux-royal-2, #003d82) 100%);
   color: #fff;
   padding: 0.5rem 1rem;
   border-radius: 20px;
@@ -183,20 +183,12 @@
 }
 
 .view-details-btn {
-  background: linear-gradient(135deg, #0057b8 0%, #003d82 100%);
-  color: #fff;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
+  /* Visual styling comes from global ui primitives (`ui-btn ui-btn--primary`). */
   margin-top: auto;
 }
 
 .view-details-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.3);
+  /* Hover styling comes from global ui primitives. */
 }
 
 /* Booking Form Section */
@@ -204,9 +196,9 @@
   margin-top: 5rem;
   background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
   padding: 4rem 3rem;
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-  border-top: 4px solid #0057b8;
+  border-radius: var(--radius-md, 16px);
+  box-shadow: var(--shadow-soft, 0 8px 24px rgba(0, 0, 0, 0.1));
+  border-top: 4px solid var(--color-accent, #0057b8);
   position: relative;
   overflow: hidden;
 }
@@ -292,13 +284,6 @@
 .form-group input,
 .form-group select,
 .form-group textarea {
-  padding: 0.875rem 1rem;
-  border: 2px solid #e0e0e0;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-family: inherit;
-  transition: all 0.3s ease;
-  background: #fff;
   width: 100%;
   box-sizing: border-box;
 }
@@ -306,6 +291,7 @@
 .form-group select {
   cursor: pointer;
   appearance: none;
+  /* Keep a custom caret icon; use tokenized accent. */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%230057b8' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 1rem center;
@@ -315,14 +301,12 @@
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-  outline: none;
-  border-color: #0057b8;
-  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.1);
+  /* Focus styling comes from global ui primitives. */
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: #999;
+  /* Placeholder styling comes from global ui primitives. */
 }
 
 .form-group textarea {
@@ -343,33 +327,19 @@
 
 .submit-booking-btn {
   width: 100%;
-  padding: 1rem 2rem;
-  background: linear-gradient(135deg, #0057b8 0%, #003d82 100%);
-  color: #fff;
-  border: none;
-  border-radius: 8px;
-  font-size: 1.125rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
   margin-top: 1rem;
-  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.3);
 }
 
 .submit-booking-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 87, 184, 0.4);
+  /* Hover styling comes from global ui primitives. */
 }
 
 .submit-booking-btn:active {
-  transform: translateY(0);
+  /* Active styling comes from global ui primitives. */
 }
 
 .submit-booking-btn:disabled {
-  opacity: 0.75;
-  cursor: not-allowed;
-  transform: none;
-  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.2);
+  /* Disabled styling comes from global ui primitives. */
 }
 
 .form-submit-feedback {

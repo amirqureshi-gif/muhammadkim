@@ -1,14 +1,50 @@
 :root {
-  --color-primary: #040401;
-  --color-secondary: #fff8f6;
-  --color-text: #616161;
-  --color-accent: #0057b8;
+  /* Core palette (premium / luxury) */
+  --lux-ink: #0f1115;
+  --lux-ink-2: #1a1f26;
+  --lux-lede: #4d4d4d;
+  --lux-muted: #6b6b6b;
+  --lux-surface: #ffffff;
+  --lux-surface-2: #faf9f7;
+  --lux-surface-3: #fff8f6;
+  --lux-divider: rgba(15, 17, 21, 0.09);
+
+  /* Brand accents */
+  --lux-navy: #003566;
+  --lux-navy-2: #002a52;
+  --lux-royal: #0057b8;
+  --lux-royal-2: #003d82;
+  --lux-bronze: #7a6b52;
+  --lux-gold: #c9a962;
+  --lux-champagne: #f0e6d2;
+
+  /* Semantic aliases (existing names kept for compatibility) */
+  --color-primary: var(--lux-ink);
+  --color-secondary: var(--lux-surface-3);
+  --color-text: #5c5c5c;
+  --color-accent: var(--lux-royal);
   --color-white: #ffffff;
   --color-divider: #ececec;
-  --lux-bronze: #7a6b52;
-  --lux-bronze-light: #c9a962;
-  --lux-ink: #121212;
-  --lux-lede: #4d4d4d;
+
+  /* Type */
+  --font-body: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Epilogue', ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-2xl: 30px;
+  --radius-pill: 999px;
+
+  /* Shadows (subtle, “premium”) */
+  --shadow-soft: 0 12px 36px rgba(15, 17, 21, 0.06);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 18px 44px rgba(15, 17, 21, 0.06);
+  --shadow-float: 0 28px 56px rgba(15, 17, 21, 0.12);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(0, 87, 184, 0.14);
 }
 
 * {
@@ -19,7 +55,7 @@
 
 body {
   margin: 0;
-  font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   color: var(--color-text);
   background: #fff;
@@ -31,8 +67,22 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: 'Epilogue', sans-serif;
-  color: #ffffff;
+  font-family: var(--font-display);
+  color: var(--lux-ink);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(201, 169, 98, 0.28);
+}
+
+/* Consistent focus style across forms/buttons/links */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
 }
 
 code {

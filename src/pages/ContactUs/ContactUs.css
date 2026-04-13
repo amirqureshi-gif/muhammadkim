@@ -143,7 +143,7 @@
   background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
   padding: 3rem;
   border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-soft, 0 8px 24px rgba(0, 0, 0, 0.1));
   position: relative;
   overflow: hidden;
 }
@@ -155,7 +155,7 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #0057b8 0%, #FF4F00 100%);
+  background: linear-gradient(90deg, var(--lux-gold, #c9a962) 0%, var(--color-accent, #0057b8) 55%, var(--lux-gold, #c9a962) 100%);
 }
 
 .section-icon-wrapper {
@@ -194,7 +194,7 @@
   background: #fff;
   padding: 1.5rem;
   border-radius: 12px;
-  border-left: 4px solid #FF4F00;
+  border-left: 4px solid var(--lux-gold, #c9a962);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   transition: all 0.3s ease;
 }
@@ -207,13 +207,13 @@
 .checkmark-circle {
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #FF4F00 0%, #ff6b2b 100%);
+  background: linear-gradient(135deg, var(--lux-gold, #c9a962) 0%, var(--lux-bronze, #7a6b52) 100%);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(255, 79, 0, 0.3);
+  box-shadow: 0 6px 18px rgba(201, 169, 98, 0.25);
 }
 
 .trust-feature .checkmark {
@@ -243,10 +243,10 @@
 .commitment-section {
   margin-bottom: 4rem;
   text-align: center;
-  background: linear-gradient(135deg, #0057b8 0%, #003d82 100%);
+  background: linear-gradient(155deg, var(--lux-navy, #003566) 0%, var(--lux-navy-2, #002a52) 38%, #061018 100%);
   padding: 3rem;
   border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 87, 184, 0.3);
+  box-shadow: 0 28px 56px rgba(0, 42, 82, 0.35), 0 8px 24px rgba(15, 17, 21, 0.12);
   color: #fff;
   position: relative;
   overflow: hidden;
@@ -283,7 +283,7 @@
 
 .commitment-tagline {
   font-size: 1.5rem !important;
-  color: #FF4F00 !important;
+  color: var(--lux-gold, #c9a962) !important;
   margin: 2rem 0 !important;
   position: relative;
   z-index: 1;
@@ -300,7 +300,7 @@
   background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
   padding: 3rem;
   border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-soft, 0 8px 24px rgba(0, 0, 0, 0.1));
   position: relative;
   overflow: hidden;
 }
@@ -312,7 +312,7 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #0057b8 0%, #FF4F00 100%);
+  background: linear-gradient(90deg, var(--lux-gold, #c9a962) 0%, var(--color-accent, #0057b8) 55%, var(--lux-gold, #c9a962) 100%);
 }
 
 .trusted-brands {
@@ -364,7 +364,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, #0057b8 0%, #FF4F00 100%);
+  background: linear-gradient(90deg, var(--lux-gold, #c9a962) 0%, var(--color-accent, #0057b8) 60%, var(--lux-gold, #c9a962) 100%);
   transform: scaleX(0);
   transition: transform 0.3s ease;
 }
@@ -408,7 +408,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(0, 87, 184, 0.1) 0%, rgba(255, 79, 0, 0.1) 100%);
+  background: linear-gradient(135deg, rgba(0, 87, 184, 0.08) 0%, rgba(201, 169, 98, 0.12) 100%);
   border-radius: 50%;
   border: 2px solid rgba(0, 87, 184, 0.2);
   font-size: 2rem;
@@ -612,23 +612,17 @@
 
 .form-group input,
 .form-group textarea {
-  padding: 0.875rem;
-  border: 2px solid #e0e0e0;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-family: inherit;
-  transition: border-color 0.3s ease;
+  /* Visual styling comes from global ui primitives (`ui-input`, `ui-textarea`). */
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: #999;
+  /* Placeholder styling comes from global ui primitives. */
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
-  outline: none;
-  border-color: #0057b8;
+  /* Focus styling comes from global ui primitives. */
 }
 
 .form-group textarea {
@@ -636,16 +630,7 @@
 }
 
 .submit-button {
-  padding: 1rem 2rem;
-  background: linear-gradient(135deg, #0057b8 0%, #003d82 100%);
-  color: #fff;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.3);
+  /* Visual styling comes from global ui primitives (`ui-btn ui-btn--primary`). */
   position: relative;
   overflow: hidden;
 }
@@ -669,12 +654,11 @@
 }
 
 .submit-button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 87, 184, 0.4);
+  /* Hover styling comes from global ui primitives. */
 }
 
 .submit-button:active {
-  transform: translateY(0);
+  /* Active styling comes from global ui primitives. */
 }
 
 @media (max-width: 768px) {

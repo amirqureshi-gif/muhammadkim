@@ -56,36 +56,25 @@
 
 .newsletter-input {
   flex: 1;
-  padding: 0.75rem;
-  border: 1px solid #444;
+  /* Visual styling comes from global ui primitives (`ui-input`). */
   background: #2a2a2a;
   color: #fff;
-  border-radius: 4px;
-  font-size: 1rem;
 }
 
 .newsletter-input::placeholder {
-  color: #999;
+  /* Placeholder styling comes from global ui primitives. */
 }
 
 .newsletter-input:focus {
-  outline: none;
-  border-color: #0057b8;
+  /* Focus styling comes from global ui primitives. */
 }
 
 .newsletter-button {
-  padding: 0.75rem 1.5rem;
-  background: #0057b8;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-weight: 600;
-  transition: background 0.3s ease;
+  /* Visual styling comes from global ui primitives (`ui-btn ui-btn--gold`). */
 }
 
 .newsletter-button:hover {
-  background: #003d82;
+  /* Hover styling comes from global ui primitives. */
 }
 
 .footer-bottom {

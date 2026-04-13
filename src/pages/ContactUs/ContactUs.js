@@ -267,6 +267,7 @@ const ContactUs = () => {
                       placeholder="Enter Your Name"
                       value={formData.name}
                       onChange={handleChange}
+                      className="ui-input"
                       required
                     />
                   </div>
@@ -278,6 +279,7 @@ const ContactUs = () => {
                       placeholder="Enter Your Email"
                       value={formData.email}
                       onChange={handleChange}
+                      className="ui-input"
                       required
                     />
                   </div>
@@ -289,6 +291,7 @@ const ContactUs = () => {
                       placeholder="Enter Your Number"
                       value={formData.phone}
                       onChange={handleChange}
+                      className="ui-input"
                     />
                   </div>
                   <div className="form-group">
@@ -299,10 +302,11 @@ const ContactUs = () => {
                       placeholder="Write Your Message"
                       value={formData.message}
                       onChange={handleChange}
+                      className="ui-textarea"
                       required
                     ></textarea>
                   </div>
-                  <button type="submit" className="submit-button">Send Message</button>
+                  <button type="submit" className="submit-button ui-btn ui-btn--primary">Send Message</button>
                 </form>
               </div>
             </div>
